@@ -7,4 +7,9 @@ vegetables to buy:
 items to buy:
 -slippers
 
+dairy:
+milk
+eggs
+cheese
+
 future purchases:
