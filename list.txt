@@ -6,3 +6,5 @@ vegetables to buy:
 
 items to buy:
 -slippers
+
+future purchases:
