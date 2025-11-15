@@ -1,5 +1,8 @@
-items to buy:
+vegetables to buy:
 - cucumber
 - tomatoes
 - potatoes
 - courgette
+
+items to buy:
+-slippers
